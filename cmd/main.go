@@ -1,5 +1,11 @@
 package main
 
+import (
+	"fmt"
+	"github.com/appading/expense-tracker/internal/cli"
+)
+
 func main() {
-	//main func
+	fmt.Println("Application starting...")
+	cli.Run()
 }
